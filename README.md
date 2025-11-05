@@ -2,7 +2,7 @@ Instructions
 
 Step 1: Open the Terminal and authenticate using gh (Github CLI):
 
-"gh auth login"
+"""gh auth login"""
 
 Step 2: Create an authentication token in your Github account with specified scopes given in the terminal. Copy it from Github and paste it. Verify autherization was successful.
 
